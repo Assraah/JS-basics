@@ -18,3 +18,21 @@ Arrays are used to store and manipulate collections of data:
  - UI elements. 
 They can be used to iterate over multiple values, perform operations on each element, and validate the expected results against the actual results.*/
 
+//2. Array Declaration and Initialization 
+// Standard way:
+let array =[]; //blank array
+let array1 = ['assra', 'is', 'a', 'QA', 'automation', 'engineer'];
+let mixed = ['assra', 1, true, null, undefined, {name: 'assra'}, [1, 2, 3]]; //mixed array(only possible in JS not in JAVA)
+
+//Constructor way/Advanced way: -Interview question
+let arr = new Array(3); //empty slot ki 3 size wali array create kry ga
+let arr1 = new Array('assra', 'is', 'a', 1, true, 'QA', 'automation', 'engineer'); //array with values in it
+
+//Sparce array - Interview question
+// to print the size of an array we use a parameter called length
+let arr2 = new Array(3);    
+console.log(arr2.length); //3
+console.log(arr2[0]); //undefined
+console.log(arr2[1]); //undefined
+console.log(arr2[2]); //undefined
+
